@@ -54,6 +54,7 @@ codex plugin add <package>@craft-agent
 | `signal-tools`     | [craft-agent/signal-tools](https://github.com/craft-agent/signal-tools)         |
 | `google-tools`     | [craft-agent/google-tools](https://github.com/craft-agent/google-tools)         |
 | `x-tools`          | [craft-agent/x-tools](https://github.com/craft-agent/x-tools)                   |
+| `writing-tools`    | [craft-agent/writing-tools](https://github.com/craft-agent/writing-tools)       |
 
 A package that has no release yet is left out until its first release.
 

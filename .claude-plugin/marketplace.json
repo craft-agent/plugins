@@ -105,6 +105,17 @@
       },
       "description": "Unofficial X tools for coding agents: read posts and profiles, save post media, never write to X.",
       "category": "development"
+    },
+    {
+      "name": "writing-tools",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/craft-agent/writing-tools.git",
+        "ref": "v0.1.1",
+        "sha": "df4b03099d2eb186812ae1e0137b28bad3dd63fe"
+      },
+      "description": "Japanese writing tools for coding agents: a neutral inspector and the skill that uses it.",
+      "category": "development"
     }
   ]
 }
