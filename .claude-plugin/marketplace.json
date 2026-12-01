@@ -89,8 +89,8 @@
       "source": {
         "source": "url",
         "url": "https://github.com/craft-agent/google-tools.git",
-        "ref": "v0.1.1",
-        "sha": "4af7d994e30ed49d6cb41d72bf69864650a220b5"
+        "ref": "v0.2.0",
+        "sha": "acf90f32b36b1c7ee3dad5d888cf571d44c9515c"
       },
       "description": "Google tools for coding agents: Sheets, Gmail, Drive and Google Cloud.",
       "category": "development"
