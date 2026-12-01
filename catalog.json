@@ -12,6 +12,7 @@
     "craft-agent/whatsapp-tools",
     "craft-agent/signal-tools",
     "craft-agent/google-tools",
-    "craft-agent/x-tools"
+    "craft-agent/x-tools",
+    "craft-agent/writing-tools"
   ]
 }
