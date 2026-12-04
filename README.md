@@ -55,6 +55,7 @@ codex plugin add <package>@craft-agent
 | `google-tools`     | [craft-agent/google-tools](https://github.com/craft-agent/google-tools)         |
 | `x-tools`          | [craft-agent/x-tools](https://github.com/craft-agent/x-tools)                   |
 | `writing-tools`    | [craft-agent/writing-tools](https://github.com/craft-agent/writing-tools)       |
+| `opencode-tools`   | [craft-agent/opencode-tools](https://github.com/craft-agent/opencode-tools)     |
 
 A package that has no release yet is left out until its first release.
 

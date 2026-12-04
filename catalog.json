@@ -13,6 +13,7 @@
     "craft-agent/signal-tools",
     "craft-agent/google-tools",
     "craft-agent/x-tools",
-    "craft-agent/writing-tools"
+    "craft-agent/writing-tools",
+    "craft-agent/opencode-tools"
   ]
 }
