@@ -9,8 +9,8 @@
       "source": {
         "source": "url",
         "url": "https://github.com/craft-agent/github-tools.git",
-        "ref": "v0.17.0",
-        "sha": "874173a44ae6544061529d7f53de35846ad9cc21"
+        "ref": "v0.17.1",
+        "sha": "520274689add54aa5764436855d1446715400890"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -65,8 +65,8 @@
       "source": {
         "source": "url",
         "url": "https://github.com/craft-agent/telegram-tools.git",
-        "ref": "v0.8.0",
-        "sha": "8852991f4569e71ff22cb75a8fa874aad4b77b81"
+        "ref": "v0.9.0",
+        "sha": "e60fd4b4961f7d3caf5411e1cf8ae5fb0c80563a"
       },
       "policy": {
         "installation": "AVAILABLE",
