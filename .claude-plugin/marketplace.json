@@ -111,8 +111,8 @@
       "source": {
         "source": "url",
         "url": "https://github.com/craft-agent/writing-tools.git",
-        "ref": "v0.2.0",
-        "sha": "c92b79ad71f6eef38807896c87975286afaf3cdb"
+        "ref": "v0.2.1",
+        "sha": "5201c6d4934fe0773fc824bf78b279e669fb5d50"
       },
       "description": "Japanese writing tools for coding agents: a neutral inspector and the skill that uses it.",
       "category": "development"
