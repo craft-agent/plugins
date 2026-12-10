@@ -127,6 +127,17 @@
       },
       "description": "OpenCode tools for coding agents: start, follow, steer and answer sessions from another harness.",
       "category": "development"
+    },
+    {
+      "name": "substack-tools",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/craft-agent/substack-tools.git",
+        "ref": "v0.2.0",
+        "sha": "40eee7d70a03ef3b9785aed53a36a4907c6446b6"
+      },
+      "description": "Unofficial Substack tools for coding agents: posts, inbox, stats, drafts, publishing and Notes.",
+      "category": "development"
     }
   ]
 }

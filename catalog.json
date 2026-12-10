@@ -14,6 +14,7 @@
     "craft-agent/google-tools",
     "craft-agent/x-tools",
     "craft-agent/writing-tools",
-    "craft-agent/opencode-tools"
+    "craft-agent/opencode-tools",
+    "craft-agent/substack-tools"
   ]
 }
