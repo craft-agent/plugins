@@ -57,6 +57,7 @@ codex plugin add <package>@craft-agent
 | `writing-tools`    | [craft-agent/writing-tools](https://github.com/craft-agent/writing-tools)       |
 | `opencode-tools`   | [craft-agent/opencode-tools](https://github.com/craft-agent/opencode-tools)     |
 | `substack-tools`   | [craft-agent/substack-tools](https://github.com/craft-agent/substack-tools)     |
+| `web-ui-tools`     | [craft-agent/web-ui-tools](https://github.com/craft-agent/web-ui-tools)         |
 
 A package that has no release yet is left out until its first release.
 
