@@ -144,8 +144,8 @@
       "source": {
         "source": "url",
         "url": "https://github.com/craft-agent/web-ui-tools.git",
-        "ref": "v0.1.0",
-        "sha": "6732620d7a308a935200864a0b999afe4f8cd5f2"
+        "ref": "v0.1.1",
+        "sha": "1c8def4c75340c1d5803fb09af1a6963e9b1f20c"
       },
       "description": "Web UI tools for coding agents: rendered-page checks, image measurements and design skills.",
       "category": "development"
