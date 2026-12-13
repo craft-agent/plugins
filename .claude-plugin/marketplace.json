@@ -138,6 +138,17 @@
       },
       "description": "Unofficial Substack tools for coding agents: posts, inbox, stats, drafts, publishing and Notes.",
       "category": "development"
+    },
+    {
+      "name": "web-ui-tools",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/craft-agent/web-ui-tools.git",
+        "ref": "v0.1.0",
+        "sha": "6732620d7a308a935200864a0b999afe4f8cd5f2"
+      },
+      "description": "Web UI tools for coding agents: rendered-page checks, image measurements and design skills.",
+      "category": "development"
     }
   ]
 }
