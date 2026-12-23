@@ -149,8 +149,8 @@
       "source": {
         "source": "url",
         "url": "https://github.com/craft-agent/opencode-tools.git",
-        "ref": "v0.2.0",
-        "sha": "3b4d73b86b9073b6643505a1b9b1704b6b1e779a"
+        "ref": "v0.2.1",
+        "sha": "237b427e887976c6573f5aefc7bfda491358651c"
       },
       "policy": {
         "installation": "AVAILABLE",
