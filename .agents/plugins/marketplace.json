@@ -9,8 +9,8 @@
       "source": {
         "source": "url",
         "url": "https://github.com/craft-agent/github-tools.git",
-        "ref": "v0.17.1",
-        "sha": "520274689add54aa5764436855d1446715400890"
+        "ref": "v0.17.2",
+        "sha": "176d0c2298c8e6c3b0949659e3cc74e710e310fe"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -23,8 +23,8 @@
       "source": {
         "source": "url",
         "url": "https://github.com/craft-agent/git-tools.git",
-        "ref": "v0.6.0",
-        "sha": "9d44049463b90642d6903621a68e88024c075287"
+        "ref": "v0.6.1",
+        "sha": "d6cdbed270f4cf37822935f637efa76b34cfa70e"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -37,8 +37,8 @@
       "source": {
         "source": "url",
         "url": "https://github.com/craft-agent/cloudflare-tools.git",
-        "ref": "v0.14.0",
-        "sha": "996dc5740cbf9ff2e22d048d2fec8d26b8e712ab"
+        "ref": "v0.14.1",
+        "sha": "957292ddb3cf6ef3b76854605e32477f25248dcb"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -51,8 +51,8 @@
       "source": {
         "source": "url",
         "url": "https://github.com/craft-agent/discord-tools.git",
-        "ref": "v1.4.0",
-        "sha": "69e6423f222b758dc47ae235b1461390b143ccc0"
+        "ref": "v1.4.1",
+        "sha": "a635618735cc70d2321f79190d35bbde56307950"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -65,8 +65,8 @@
       "source": {
         "source": "url",
         "url": "https://github.com/craft-agent/telegram-tools.git",
-        "ref": "v0.9.0",
-        "sha": "e60fd4b4961f7d3caf5411e1cf8ae5fb0c80563a"
+        "ref": "v0.9.1",
+        "sha": "c46c16899bdec384484deb61aa138500eba42d7f"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -79,8 +79,8 @@
       "source": {
         "source": "url",
         "url": "https://github.com/craft-agent/whatsapp-tools.git",
-        "ref": "v0.5.0",
-        "sha": "02ca09716ccc81996328c4c19c216b002b383afa"
+        "ref": "v0.5.1",
+        "sha": "e0275ea218f32f72f5cc38babbb6d289412b9c7a"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -93,8 +93,8 @@
       "source": {
         "source": "url",
         "url": "https://github.com/craft-agent/signal-tools.git",
-        "ref": "v0.8.0",
-        "sha": "04868dd0ae42f80f46ca7522238d10b97f4f5ff8"
+        "ref": "v0.8.1",
+        "sha": "93e7348f945495125278c8a028323dde65fd0fb8"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -107,8 +107,8 @@
       "source": {
         "source": "url",
         "url": "https://github.com/craft-agent/google-tools.git",
-        "ref": "v0.2.0",
-        "sha": "acf90f32b36b1c7ee3dad5d888cf571d44c9515c"
+        "ref": "v0.2.1",
+        "sha": "52a4467ad55e3f4c7d3841187c70666dcb43b605"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -121,8 +121,8 @@
       "source": {
         "source": "url",
         "url": "https://github.com/craft-agent/x-tools.git",
-        "ref": "v0.3.1",
-        "sha": "e5ecdea88b17e5eb36459898aa9c777a132809bd"
+        "ref": "v0.3.2",
+        "sha": "f3c7def1798596baa616b969bad43b1b493ee0e0"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -135,8 +135,8 @@
       "source": {
         "source": "url",
         "url": "https://github.com/craft-agent/writing-tools.git",
-        "ref": "v0.3.0",
-        "sha": "5d8de4d5d619b60a0b616536ea4b055f426436d0"
+        "ref": "v0.3.1",
+        "sha": "c3bb6baf5e8169d3ee7fb30688896ba2b0a289b8"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -149,8 +149,8 @@
       "source": {
         "source": "url",
         "url": "https://github.com/craft-agent/opencode-tools.git",
-        "ref": "v0.2.1",
-        "sha": "237b427e887976c6573f5aefc7bfda491358651c"
+        "ref": "v0.3.0",
+        "sha": "cdd0ba28fe34bbb7e232745205b0fa62a06bc6b5"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -163,8 +163,8 @@
       "source": {
         "source": "url",
         "url": "https://github.com/craft-agent/substack-tools.git",
-        "ref": "v0.2.0",
-        "sha": "40eee7d70a03ef3b9785aed53a36a4907c6446b6"
+        "ref": "v0.2.1",
+        "sha": "d010eac6d574a15a091336fc053f23ac59b22c0e"
       },
       "policy": {
         "installation": "AVAILABLE",
