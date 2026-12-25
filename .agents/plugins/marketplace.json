@@ -9,8 +9,8 @@
       "source": {
         "source": "url",
         "url": "https://github.com/craft-agent/github-tools.git",
-        "ref": "v0.17.2",
-        "sha": "176d0c2298c8e6c3b0949659e3cc74e710e310fe"
+        "ref": "v0.18.0",
+        "sha": "16284148e9d54477cdaaa18da0735cfed5e17e43"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -23,8 +23,8 @@
       "source": {
         "source": "url",
         "url": "https://github.com/craft-agent/git-tools.git",
-        "ref": "v0.6.1",
-        "sha": "d6cdbed270f4cf37822935f637efa76b34cfa70e"
+        "ref": "v0.7.0",
+        "sha": "31820a81bac09a3e162c43dbe5a1108b8d5f0e88"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -149,8 +149,8 @@
       "source": {
         "source": "url",
         "url": "https://github.com/craft-agent/opencode-tools.git",
-        "ref": "v0.3.0",
-        "sha": "cdd0ba28fe34bbb7e232745205b0fa62a06bc6b5"
+        "ref": "v0.4.0",
+        "sha": "f0cf0febfa1e792cd4920da72132c963703d895c"
       },
       "policy": {
         "installation": "AVAILABLE",
