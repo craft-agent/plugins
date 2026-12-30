@@ -16,6 +16,7 @@
     "craft-agent/writing-tools",
     "craft-agent/opencode-tools",
     "craft-agent/substack-tools",
-    "craft-agent/web-ui-tools"
+    "craft-agent/web-ui-tools",
+    "craft-agent/desk-tools"
   ]
 }
