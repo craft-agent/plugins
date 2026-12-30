@@ -149,6 +149,17 @@
       },
       "description": "Web UI tools for coding agents: rendered-page checks, image measurements and design skills.",
       "category": "development"
+    },
+    {
+      "name": "desk-tools",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/craft-agent/desk-tools.git",
+        "ref": "v0.1.1",
+        "sha": "f514d44e70d1de9ea78b77830fff6a29261266d5"
+      },
+      "description": "Desk tools for coding agents: drafts, an inbox, projects and a restorable trash.",
+      "category": "development"
     }
   ]
 }

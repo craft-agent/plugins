@@ -58,6 +58,7 @@ codex plugin add <package>@craft-agent
 | `opencode-tools`   | [craft-agent/opencode-tools](https://github.com/craft-agent/opencode-tools)     |
 | `substack-tools`   | [craft-agent/substack-tools](https://github.com/craft-agent/substack-tools)     |
 | `web-ui-tools`     | [craft-agent/web-ui-tools](https://github.com/craft-agent/web-ui-tools)         |
+| `desk-tools`       | [craft-agent/desk-tools](https://github.com/craft-agent/desk-tools)             |
 
 A package that has no release yet is left out until its first release.
 
