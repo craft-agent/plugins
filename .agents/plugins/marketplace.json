@@ -9,8 +9,8 @@
       "source": {
         "source": "url",
         "url": "https://github.com/craft-agent/github-tools.git",
-        "ref": "v0.20.0",
-        "sha": "c68cf1ad173ecd3da790c0336b333520dd402a83"
+        "ref": "v0.21.0",
+        "sha": "19489be21ea7b499d35015428031a4cc369e1608"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -51,8 +51,8 @@
       "source": {
         "source": "url",
         "url": "https://github.com/craft-agent/discord-tools.git",
-        "ref": "v1.5.0",
-        "sha": "218aef011fdedc220e63faeaccb314b9941247c6"
+        "ref": "v1.6.0",
+        "sha": "eba30fdade33718b3ad3dc8eafad7ea02084e447"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -191,8 +191,8 @@
       "source": {
         "source": "url",
         "url": "https://github.com/craft-agent/desk-tools.git",
-        "ref": "v0.1.1",
-        "sha": "f514d44e70d1de9ea78b77830fff6a29261266d5"
+        "ref": "v0.2.0",
+        "sha": "64d4f22996a5aae062e541478aba91659e0da84c"
       },
       "policy": {
         "installation": "AVAILABLE",
