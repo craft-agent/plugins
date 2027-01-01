@@ -149,8 +149,8 @@
       "source": {
         "source": "url",
         "url": "https://github.com/craft-agent/opencode-tools.git",
-        "ref": "v0.5.0",
-        "sha": "9d39b920efd43acd5fbef22c5e8dd025ade13d85"
+        "ref": "v0.6.0",
+        "sha": "94fc228df2ba6070b92664538d9df5bc3a90b088"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -191,8 +191,8 @@
       "source": {
         "source": "url",
         "url": "https://github.com/craft-agent/desk-tools.git",
-        "ref": "v0.2.0",
-        "sha": "64d4f22996a5aae062e541478aba91659e0da84c"
+        "ref": "v0.4.0",
+        "sha": "42159eab560784ca7fd64b5dfebe89f7325cf229"
       },
       "policy": {
         "installation": "AVAILABLE",
