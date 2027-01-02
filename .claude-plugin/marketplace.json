@@ -12,8 +12,8 @@
       "source": {
         "source": "url",
         "url": "https://github.com/craft-agent/github-tools.git",
-        "ref": "v0.21.0",
-        "sha": "19489be21ea7b499d35015428031a4cc369e1608"
+        "ref": "v0.22.0",
+        "sha": "d7387fa3132c5c7cf87552127cdf8518e231020a"
       },
       "description": "GitHub tools for coding agents: issues, boards, pull requests, repositories, releases and Actions.",
       "category": "development"
@@ -23,8 +23,8 @@
       "source": {
         "source": "url",
         "url": "https://github.com/craft-agent/git-tools.git",
-        "ref": "v0.8.0",
-        "sha": "1ab50f88de6f8f2a6111ff7ac84a6f11f2fa401d"
+        "ref": "v0.9.0",
+        "sha": "0617ca1659249dab74205074fcf1a4822bb85645"
       },
       "description": "Git tools for coding agents: state, commits, rewrites and stacked branches, worktrees and pushing.",
       "category": "development"
